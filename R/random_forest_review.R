@@ -317,7 +317,29 @@ gene_classifier2 <- randomForest(x = dfTraining[, 86:87], y = as.factor(dfTraini
 
 gene_classifier2
 
-# This model compares two feature.
+# This model compares two features.
+
+# The output for both random forest models ----
+
+# Type of random forest: classification
+# The model is predicting categories (gene types), rather than numerical values.
+
+# Number of trees: 50
+# The Random Forest contains 50 individual decision trees.
+# Each tree makes its own prediction, and the predictions are combined through majority voting.
+
+# No. of variables tried at each split: 1
+# At each decision point, the tree randomly considers 1 available feature when deciding how to split the data into branches.
+
+# OOB estimate of error rate: 0%
+# OOB (Out-of-Bag) error estimates how often the model incorrectly classifies training sequences that were left out of a tree's training sample.
+# An error rate of 0% means no incorrect OOB classifications were observed.
+
+# Confusion Matrix ----
+# Compares the actual gene classifications (rows) against the model's predictions (columns).
+
+# Class.error
+# Shows the proportion of incorrectly classified sequences for each gene category.
 
 # Predicting validation set ----
 

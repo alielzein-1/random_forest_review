@@ -1,0 +1,41 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+*.Rproj
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+~$*
+
+# Generated outputs
+*.png
+*.pdf
+*.jpeg
+*.jpg
+
+# Large datasets (keep raw data off GitHub)
+data/*.tsv
+data/*.csv
+data/*.fasta
+data/*.fastq
+data/*.fa
+data/*.fq
+
+# Compressed sequencing data
+*.gz
+*.zip
+
+# Python environments (if used later)
+__pycache__/
+.venv/
+venv/

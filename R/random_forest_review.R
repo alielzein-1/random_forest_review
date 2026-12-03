@@ -20,12 +20,12 @@ library(randomForest)
 conflicted::conflicts_prefer(base::as.factor)
 
 # Reading in data ----
-df_cotesia <- read_tsv("../data/wasps.tsv", locale = locale(encoding = "Latin1"))
+df_cotesia_int <- read_tsv("../data/wasps.tsv", locale = locale(encoding = "Latin1"))
 
 # Inspecting data ----
 
 # Count the number of DNA sequences available for each gene marker
-df_cotesia.bymarker <- df_cotesia |> 
+df_cotesia.bymarker <- df_cotesia_int |> 
   filter(!is.na(nucleotides)) |> 
   count(markercode) |> 
   arrange(desc(n)) |> 
@@ -39,7 +39,7 @@ df_cotesia.bymarker <- df_cotesia |>
 # Filtering out popular markers ----
 
 # Keep only sequences belonging to COI-5P and 28S
-dfCOI28S <- df_cotesia |> 
+dfCOI28S <- df_cotesia_int |> 
   filter(!is.na(nucleotides)) |> 
   filter(markercode == "COI-5P" | markercode == "28S")
 
